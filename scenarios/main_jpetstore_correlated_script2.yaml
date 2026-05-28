@@ -1,0 +1,407 @@
+# ============================================================================
+# RELAMPO YAML - AUTO-GENERATED FROM RECORDING
+# ============================================================================
+# Recorded: 2026-05-28 07:34:41 UTC
+# Recording duration: 2m2.153s
+# Total requests captured: 12
+# Configuration: capture_response = true
+# ============================================================================
+test:
+    name: Recording from petstore.octoperf.com - my_script
+    description: ""
+    version: "1.0"
+    recorded_at: "2026-05-28T07:34:41Z"
+    recorded_from: https://petstore.octoperf.com
+http_defaults:
+    base_url: https://petstore.octoperf.com
+    follow_redirects: false
+    headers:
+        Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+        Accept-Encoding: gzip, deflate, br, zstd
+        Accept-Language: en-GB,en-US;q=0.9,en;q=0.8
+        Sec-Ch-Ua: '"Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"'
+        Sec-Ch-Ua-Mobile: ?0
+        Sec-Ch-Ua-Platform: '"macOS"'
+        Sec-Fetch-Dest: document
+        Sec-Fetch-Mode: navigate
+        Sec-Fetch-Site: same-origin
+        Sec-Fetch-User: ?1
+        User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+scenarios:
+    - name: Recorded Scenario
+      load:
+        type: constant
+        users: 1
+        duration: 1m
+        ramp_up: 1s
+        iterations: 1
+      cookies:
+        mode: auto
+      steps:
+        - request:
+            method: GET
+            url: /actions/Catalog.action
+            headers:
+                Connection: keep-alive
+                Cookie: JSESSIONID=0AF1B62CC563EADE13BD295B93F1A246
+                Referer: https://petstore.octoperf.com/
+                Upgrade-Insecure-Requests: "1"
+            recorded_at: "2026-05-28T07:34:41.589452Z"
+            response:
+                status: 200
+                headers:
+                    Connection: keep-alive
+                    Content-Language: en-US
+                    Content-Length: "4736"
+                    Content-Type: text/html;charset=UTF-8
+                    Date: Thu, 28 May 2026 07:34:41 GMT
+                    Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+                body: "\n\n\n\n\n\n\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\n\"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n\n<head>\n<link rel=\"StyleSheet\" href=\"../css/jpetstore.css\" type=\"text/css\"\n\tmedia=\"screen\" />\n\n<meta name=\"generator\"\n\tcontent=\"HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org\" />\n<title>JPetStore Demo</title>\n<meta content=\"text/html; charset=windows-1252\"\n\thttp-equiv=\"Content-Type\" />\n<meta http-equiv=\"Cache-Control\" content=\"max-age=0\" />\n<meta http-equiv=\"Cache-Control\" content=\"no-cache\" />\n<meta http-equiv=\"expires\" content=\"0\" />\n<meta http-equiv=\"Expires\" content=\"Tue, 01 Jan 1980 1:00:00 GMT\" />\n<meta http-equiv=\"Pragma\" content=\"no-cache\" />\n</head>\n\n<body>\n\n<div id=\"Header\">\n\n<div id=\"Logo\">\n<div id=\"LogoContent\">\n&nbsp;\n<a href=\"/actions/Catalog.action\"><img src=\"../images/logo-topbar.svg\" /></a></div>\n</div>\n\n<div id=\"Menu\">\n<div id=\"MenuContent\"><a href=\"/actions/Cart.action?viewCart=\"><img align=\"middle\" name=\"img_cart\" src=\"../images/cart.gif\" /></a> <img align=\"middle\" src=\"../images/separator.gif\" /> \n\t<a href=\"/actions/Account.action?signonForm=\">Sign In</a>\n   <img align=\"middle\" src=\"../images/separator.gif\" /> <a\n\thref=\"../help.html\">?</a></div>\n</div>\n\n<div id=\"Search\">\n<div id=\"SearchContent\"><form method=\"post\" action=\"/actions/Catalog.action\">\n\t<input size=\"14\" name=\"keyword\" type=\"text\" />\n\t<input name=\"searchProducts\" type=\"submit\" value=\"Search\" />\n<div style=\"display: none;\"><input type=\"hidden\" name=\"_sourcePage\" value=\"HM8S2ztJVYHRmODckDPrZ4AZ1fWaXMUdGIhdy3LOTMvSMWfhlywyXbLkYSuQrcO4X6qKsSAtJx87c5MvIhqd8KcIW8ZZnuij\" /><input type=\"hidden\" name=\"__fp\" value=\"0IjM48wWTi4tXgJC6bQrYt1fe0fcpAp2YeIY0O1RaqrqLQsuTCoARQJD518iXN3R\" /></div></form></div>\n</div>\n\n<div id=\"QuickLinks\"><a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=FISH\"><img src=\"../images/sm_fish.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=DOGS\"><img src=\"../images/sm_dogs.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=REPTILES\"><img src=\"../images/sm_reptiles.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=CATS\"><img src=\"../images/sm_cats.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=BIRDS\"><img src=\"../images/sm_birds.gif\" /></a></div>\n\n</div>\n\n<div id=\"Content\">\n\n\n<div id=\"Welcome\">\n<div id=\"WelcomeContent\"></div>\n</div>\n\n<div id=\"Main\">\n<div id=\"Sidebar\">\n<div id=\"SidebarContent\"><a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=FISH\"><img src=\"../images/fish_icon.gif\" /></a> <br />\nSaltwater, Freshwater <br />\n<a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=DOGS\"><img src=\"../images/dogs_icon.gif\" /></a> <br />\nVarious Breeds <br />\n<a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=CATS\"><img src=\"../images/cats_icon.gif\" /></a> <br />\nVarious Breeds, Exotic Varieties <br />\n<a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=REPTILES\"><img src=\"../images/reptiles_icon.gif\" /></a> <br />\nLizards, Turtles, Snakes <br />\n<a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=BIRDS\"><img src=\"../images/birds_icon.gif\" /></a> <br />\nExotic Varieties</div>\n</div>\n\n<div id=\"MainImage\">\n<div id=\"MainImageContent\">\n  <map name=\"estoremap\">\n\t<area alt=\"Birds\" coords=\"72,2,280,250\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=BIRDS\" shape=\"RECT\" />\n\t<area alt=\"Fish\" coords=\"2,180,72,250\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=FISH\" shape=\"RECT\" />\n\t<area alt=\"Dogs\" coords=\"60,250,130,320\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=DOGS\" shape=\"RECT\" />\n\t<area alt=\"Reptiles\" coords=\"140,270,210,340\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=REPTILES\" shape=\"RECT\" />\n\t<area alt=\"Cats\" coords=\"225,240,295,310\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=CATS\" shape=\"RECT\" />\n\t<area alt=\"Birds\" coords=\"280,180,350,250\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=BIRDS\" shape=\"RECT\" />\n  </map>\n  <img height=\"355\" src=\"../images/splash.gif\" align=\"middle\"\n\tusemap=\"#estoremap\" width=\"350\" /></div>\n</div>\n\n<div id=\"Separator\">&nbsp;</div>\n</div>\n\n\n</div>\n\n<div id=\"CTA\">\nElevate you load-testing with <a href=\"https://octoperf.com\">OctoPerf</a>!\n</div>\n\n<div id=\"Footer\">\n\n<div id=\"PoweredBy\">\n&nbsp;&nbsp;Hosted by <a href=\"https://octoperf.com\" target=\"_blank\">https://octoperf.com</a>&nbsp;|&nbsp;Powered by <a href=\"https://mybatis.org/\" target=\"_blank\">www.mybatis.org</a>\n</div>\n\n<div id=\"Banner\"></div>\n\n</div>\n\n</body>\n</html>\n\n\n"
+                time_ms: 172
+            response_preview:
+                status: 200
+                size_bytes: 4736
+                time_ms: 172
+        - request:
+            method: GET
+            url: /actions/Account.action?signonForm=
+            headers:
+                Connection: keep-alive
+                Cookie: JSESSIONID=0AF1B62CC563EADE13BD295B93F1A246
+                Referer: https://petstore.octoperf.com/actions/Catalog.action
+                Upgrade-Insecure-Requests: "1"
+            recorded_at: "2026-05-28T07:34:54.261433Z"
+            response:
+                status: 200
+                headers:
+                    Connection: keep-alive
+                    Content-Language: en-US
+                    Content-Length: "3856"
+                    Content-Type: text/html;charset=UTF-8
+                    Date: Thu, 28 May 2026 07:34:54 GMT
+                    Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+                body: "\n\n\n\n\n\n\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\n\"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n\n<head>\n<link rel=\"StyleSheet\" href=\"../css/jpetstore.css\" type=\"text/css\"\n\tmedia=\"screen\" />\n\n<meta name=\"generator\"\n\tcontent=\"HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org\" />\n<title>JPetStore Demo</title>\n<meta content=\"text/html; charset=windows-1252\"\n\thttp-equiv=\"Content-Type\" />\n<meta http-equiv=\"Cache-Control\" content=\"max-age=0\" />\n<meta http-equiv=\"Cache-Control\" content=\"no-cache\" />\n<meta http-equiv=\"expires\" content=\"0\" />\n<meta http-equiv=\"Expires\" content=\"Tue, 01 Jan 1980 1:00:00 GMT\" />\n<meta http-equiv=\"Pragma\" content=\"no-cache\" />\n</head>\n\n<body>\n\n<div id=\"Header\">\n\n<div id=\"Logo\">\n<div id=\"LogoContent\">\n&nbsp;\n<a href=\"/actions/Catalog.action\"><img src=\"../images/logo-topbar.svg\" /></a></div>\n</div>\n\n<div id=\"Menu\">\n<div id=\"MenuContent\"><a href=\"/actions/Cart.action?viewCart=\"><img align=\"middle\" name=\"img_cart\" src=\"../images/cart.gif\" /></a> <img align=\"middle\" src=\"../images/separator.gif\" /> \n\t<a href=\"/actions/Account.action?signonForm=\">Sign In</a>\n   <img align=\"middle\" src=\"../images/separator.gif\" /> <a\n\thref=\"../help.html\">?</a></div>\n</div>\n\n<div id=\"Search\">\n<div id=\"SearchContent\"><form method=\"post\" action=\"/actions/Catalog.action\">\n\t<input size=\"14\" name=\"keyword\" type=\"text\" />\n\t<input name=\"searchProducts\" type=\"submit\" value=\"Search\" />\n<div style=\"display: none;\"><input type=\"hidden\" name=\"_sourcePage\" value=\"BrLLs17WVMlYpmOG1kpwfuraudWG4Lq8JWGGfvTZ8sWKnGt1I1KKsshTVMBWNv9bgJn3p_dnaiZD8PAXvMQqR_8QiiiKvXxaTxenh9Wb7g0=\" /><input type=\"hidden\" name=\"__fp\" value=\"sD5IcG8fQ0NKCxijvLGsmwzsZQK9PqpIxcqFRWJioq9L4gzI5bq62EZKpDf774Ji\" /></div></form></div>\n</div>\n\n<div id=\"QuickLinks\"><a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=FISH\"><img src=\"../images/sm_fish.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=DOGS\"><img src=\"../images/sm_dogs.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=REPTILES\"><img src=\"../images/sm_reptiles.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=CATS\"><img src=\"../images/sm_cats.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=BIRDS\"><img src=\"../images/sm_birds.gif\" /></a></div>\n\n</div>\n\n<div id=\"Content\">\n\n\n<div id=\"Catalog\"><form method=\"post\" action=\"/actions/Account.action\">\n\n\t<p>Please enter your username and password.</p>\n\t<p>Username:<input name=\"username\" id=\"stripes-654768110\" type=\"text\" /><script type=\"text/javascript\">setTimeout(function(){try{var z=document.getElementById('stripes-654768110');z.focus();z.select();}catch(e){}},1);</script> <br />\n\tPassword:<input name=\"password\" type=\"password\" value=\"j2ee\" /></p>\n\t<input name=\"signon\" type=\"submit\" value=\"Login\" />\n\n<div style=\"display: none;\"><input type=\"hidden\" name=\"_sourcePage\" value=\"aWmXe8ZxoI-7l9tKPQXogtA-6CoM-GHYvWJRMvGXBTGJcnjsIZk23MLFYDWAR2bt0OLfugOViMS-jtOXCIhVAf2f9NyeX-hfUJnrRDprJlA=\" /><input type=\"hidden\" name=\"__fp\" value=\"Kb7mT_qx9s7QgDyMrjT_JueLqV6RQGior1HG4TUgOROQeSemMwGI4kJIl5CJsnZR\" /></div></form> Need a user name and password? <a href=\"/actions/Account.action?newAccountForm=\">Register Now!</a></div>\n\n\n</div>\n\n<div id=\"CTA\">\nElevate you load-testing with <a href=\"https://octoperf.com\">OctoPerf</a>!\n</div>\n\n<div id=\"Footer\">\n\n<div id=\"PoweredBy\">\n&nbsp;&nbsp;Hosted by <a href=\"https://octoperf.com\" target=\"_blank\">https://octoperf.com</a>&nbsp;|&nbsp;Powered by <a href=\"https://mybatis.org/\" target=\"_blank\">www.mybatis.org</a>\n</div>\n\n<div id=\"Banner\"></div>\n\n</div>\n\n</body>\n</html>\n\n\n"
+                time_ms: 181
+            response_preview:
+                status: 200
+                size_bytes: 3856
+                time_ms: 181
+            extractors:
+                - type: regex
+                  from: body
+                  var: __fp1
+                  default: Regex value not found
+                  pattern: (?is)<input[^>]*name=["']__fp["'][^>]*value=["']([^"']+)["']
+                  group: "1"
+                - type: regex
+                  from: body
+                  var: _sourcePage1
+                  default: Regex value not found
+                  pattern: (?is)<input[^>]*name=["']_sourcePage["'][^>]*value=["']([^"']+)["']
+                  group: "1"
+        - request:
+            method: POST
+            url: /actions/Account.action
+            headers:
+                Cache-Control: max-age=0
+                Connection: keep-alive
+                Content-Length: "247"
+                Content-Type: application/x-www-form-urlencoded
+                Cookie: JSESSIONID=0AF1B62CC563EADE13BD295B93F1A246
+                Origin: https://petstore.octoperf.com
+                Referer: https://petstore.octoperf.com/actions/Account.action?signonForm=
+                Upgrade-Insecure-Requests: "1"
+            body:
+                - username: Marg Aman
+                - password: welcome@123
+                - signon: Login
+                - _sourcePage: '{{_sourcePage1}}'
+                - __fp: '{{__fp1}}'
+            recorded_at: "2026-05-28T07:35:21.137886Z"
+            response:
+                status: 302
+                headers:
+                    Connection: keep-alive
+                    Content-Language: en-US
+                    Content-Length: "0"
+                    Date: Thu, 28 May 2026 07:35:21 GMT
+                    Location: /actions/Catalog.action
+                    Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+                time_ms: 183
+            response_preview:
+                status: 302
+                size_bytes: 0
+                time_ms: 183
+        - request:
+            method: GET
+            url: /actions/Catalog.action
+            headers:
+                Cache-Control: max-age=0
+                Connection: keep-alive
+                Cookie: JSESSIONID=0AF1B62CC563EADE13BD295B93F1A246
+                Referer: https://petstore.octoperf.com/actions/Account.action?signonForm=
+                Upgrade-Insecure-Requests: "1"
+            recorded_at: "2026-05-28T07:35:21.325892Z"
+            response:
+                status: 200
+                headers:
+                    Connection: keep-alive
+                    Content-Language: en-US
+                    Content-Length: "4910"
+                    Content-Type: text/html;charset=UTF-8
+                    Date: Thu, 28 May 2026 07:35:21 GMT
+                    Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+                body: "\n\n\n\n\n\n\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\n\"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n\n<head>\n<link rel=\"StyleSheet\" href=\"../css/jpetstore.css\" type=\"text/css\"\n\tmedia=\"screen\" />\n\n<meta name=\"generator\"\n\tcontent=\"HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org\" />\n<title>JPetStore Demo</title>\n<meta content=\"text/html; charset=windows-1252\"\n\thttp-equiv=\"Content-Type\" />\n<meta http-equiv=\"Cache-Control\" content=\"max-age=0\" />\n<meta http-equiv=\"Cache-Control\" content=\"no-cache\" />\n<meta http-equiv=\"expires\" content=\"0\" />\n<meta http-equiv=\"Expires\" content=\"Tue, 01 Jan 1980 1:00:00 GMT\" />\n<meta http-equiv=\"Pragma\" content=\"no-cache\" />\n</head>\n\n<body>\n\n<div id=\"Header\">\n\n<div id=\"Logo\">\n<div id=\"LogoContent\">\n&nbsp;\n<a href=\"/actions/Catalog.action\"><img src=\"../images/logo-topbar.svg\" /></a></div>\n</div>\n\n<div id=\"Menu\">\n<div id=\"MenuContent\"><a href=\"/actions/Cart.action?viewCart=\"><img align=\"middle\" name=\"img_cart\" src=\"../images/cart.gif\" /></a> <img align=\"middle\" src=\"../images/separator.gif\" />  \n\t\n \n\t\n\t\t<a href=\"/actions/Account.action?signoff=\">Sign Out</a>\n\t\t<img align=\"middle\" src=\"../images/separator.gif\" />\n\t\t<a href=\"/actions/Account.action?editAccountForm=\">My Account</a>\n\t\n <img align=\"middle\" src=\"../images/separator.gif\" /> <a\n\thref=\"../help.html\">?</a></div>\n</div>\n\n<div id=\"Search\">\n<div id=\"SearchContent\"><form method=\"post\" action=\"/actions/Catalog.action\">\n\t<input size=\"14\" name=\"keyword\" type=\"text\" />\n\t<input name=\"searchProducts\" type=\"submit\" value=\"Search\" />\n<div style=\"display: none;\"><input type=\"hidden\" name=\"_sourcePage\" value=\"t3QAgqmMOXuhAQkNYxua1TBZl16YSZsc9B5m5TiEyTvYwNh1XuYSt3clhXivxQE9kP9jJci84WPFzCBQUOjagfSU45xtN6_T\" /><input type=\"hidden\" name=\"__fp\" value=\"yPkPgukAaCj4O3TzibhOLnWW3R5DYKdfqu6tp8A7c72fLVPnGhTkrit8pC7VzHRe\" /></div></form></div>\n</div>\n\n<div id=\"QuickLinks\"><a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=FISH\"><img src=\"../images/sm_fish.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=DOGS\"><img src=\"../images/sm_dogs.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=REPTILES\"><img src=\"../images/sm_reptiles.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=CATS\"><img src=\"../images/sm_cats.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=BIRDS\"><img src=\"../images/sm_birds.gif\" /></a></div>\n\n</div>\n\n<div id=\"Content\">\n\n\n<div id=\"Welcome\">\n<div id=\"WelcomeContent\">\n\t\n        Welcome Marg Aman!\n      \n</div>\n</div>\n\n<div id=\"Main\">\n<div id=\"Sidebar\">\n<div id=\"SidebarContent\"><a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=FISH\"><img src=\"../images/fish_icon.gif\" /></a> <br />\nSaltwater, Freshwater <br />\n<a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=DOGS\"><img src=\"../images/dogs_icon.gif\" /></a> <br />\nVarious Breeds <br />\n<a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=CATS\"><img src=\"../images/cats_icon.gif\" /></a> <br />\nVarious Breeds, Exotic Varieties <br />\n<a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=REPTILES\"><img src=\"../images/reptiles_icon.gif\" /></a> <br />\nLizards, Turtles, Snakes <br />\n<a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=BIRDS\"><img src=\"../images/birds_icon.gif\" /></a> <br />\nExotic Varieties</div>\n</div>\n\n<div id=\"MainImage\">\n<div id=\"MainImageContent\">\n  <map name=\"estoremap\">\n\t<area alt=\"Birds\" coords=\"72,2,280,250\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=BIRDS\" shape=\"RECT\" />\n\t<area alt=\"Fish\" coords=\"2,180,72,250\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=FISH\" shape=\"RECT\" />\n\t<area alt=\"Dogs\" coords=\"60,250,130,320\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=DOGS\" shape=\"RECT\" />\n\t<area alt=\"Reptiles\" coords=\"140,270,210,340\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=REPTILES\" shape=\"RECT\" />\n\t<area alt=\"Cats\" coords=\"225,240,295,310\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=CATS\" shape=\"RECT\" />\n\t<area alt=\"Birds\" coords=\"280,180,350,250\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=BIRDS\" shape=\"RECT\" />\n  </map>\n  <img height=\"355\" src=\"../images/splash.gif\" align=\"middle\"\n\tusemap=\"#estoremap\" width=\"350\" /></div>\n</div>\n\n<div id=\"Separator\">&nbsp;</div>\n</div>\n\n\n</div>\n\n<div id=\"CTA\">\nElevate you load-testing with <a href=\"https://octoperf.com\">OctoPerf</a>!\n</div>\n\n<div id=\"Footer\">\n\n<div id=\"PoweredBy\">\n&nbsp;&nbsp;Hosted by <a href=\"https://octoperf.com\" target=\"_blank\">https://octoperf.com</a>&nbsp;|&nbsp;Powered by <a href=\"https://mybatis.org/\" target=\"_blank\">www.mybatis.org</a>\n</div>\n\n<div id=\"Banner\">\n\t\n\t\t\n\t\n</div>\n\n</div>\n\n</body>\n</html>\n\n\n"
+                time_ms: 176
+            response_preview:
+                status: 200
+                size_bytes: 4910
+                time_ms: 176
+            extractors:
+                - type: regex
+                  from: response_body
+                  var: categoryId
+                  default: Regex value not found
+                  transform: url_decode
+                  pattern: categoryId=([A-Z]+)
+                  group: "1"
+        - request:
+            method: GET
+            url: /actions/Catalog.action?viewCategory=&categoryId={{categoryId}}
+            headers:
+                Connection: keep-alive
+                Cookie: JSESSIONID=0AF1B62CC563EADE13BD295B93F1A246
+                Referer: https://petstore.octoperf.com/actions/Catalog.action
+                Upgrade-Insecure-Requests: "1"
+            recorded_at: "2026-05-28T07:35:36.306249Z"
+            response:
+                status: 200
+                headers:
+                    Connection: keep-alive
+                    Content-Language: en-US
+                    Content-Length: "3828"
+                    Content-Type: text/html;charset=UTF-8
+                    Date: Thu, 28 May 2026 07:35:36 GMT
+                    Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+                body: "\n\n\n\n\n\n\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\n\"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n\n<head>\n<link rel=\"StyleSheet\" href=\"../css/jpetstore.css\" type=\"text/css\"\n\tmedia=\"screen\" />\n\n<meta name=\"generator\"\n\tcontent=\"HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org\" />\n<title>JPetStore Demo</title>\n<meta content=\"text/html; charset=windows-1252\"\n\thttp-equiv=\"Content-Type\" />\n<meta http-equiv=\"Cache-Control\" content=\"max-age=0\" />\n<meta http-equiv=\"Cache-Control\" content=\"no-cache\" />\n<meta http-equiv=\"expires\" content=\"0\" />\n<meta http-equiv=\"Expires\" content=\"Tue, 01 Jan 1980 1:00:00 GMT\" />\n<meta http-equiv=\"Pragma\" content=\"no-cache\" />\n</head>\n\n<body>\n\n<div id=\"Header\">\n\n<div id=\"Logo\">\n<div id=\"LogoContent\">\n&nbsp;\n<a href=\"/actions/Catalog.action\"><img src=\"../images/logo-topbar.svg\" /></a></div>\n</div>\n\n<div id=\"Menu\">\n<div id=\"MenuContent\"><a href=\"/actions/Cart.action?viewCart=\"><img align=\"middle\" name=\"img_cart\" src=\"../images/cart.gif\" /></a> <img align=\"middle\" src=\"../images/separator.gif\" />  \n\t\n \n\t\n\t\t<a href=\"/actions/Account.action?signoff=\">Sign Out</a>\n\t\t<img align=\"middle\" src=\"../images/separator.gif\" />\n\t\t<a href=\"/actions/Account.action?editAccountForm=\">My Account</a>\n\t\n <img align=\"middle\" src=\"../images/separator.gif\" /> <a\n\thref=\"../help.html\">?</a></div>\n</div>\n\n<div id=\"Search\">\n<div id=\"SearchContent\"><form method=\"post\" action=\"/actions/Catalog.action\">\n\t<input size=\"14\" name=\"keyword\" type=\"text\" />\n\t<input name=\"searchProducts\" type=\"submit\" value=\"Search\" />\n<div style=\"display: none;\"><input type=\"hidden\" name=\"_sourcePage\" value=\"PR_n-BD3OdcK9WKY7cAm1N2OhAdGHZ_hU8RPhG01EjLlRT7US_LwVzrCzUpWUaE97Oltizegom3ZwislC31O6UlkmDTsMg1pYm5j27LKdiw=\" /><input type=\"hidden\" name=\"__fp\" value=\"NH0CQMXujcwM72ed0Qd_IVuvVbds4ZA1JMFI_Ii8T4QM4y1VtQkQyPI9DFVH8aRG\" /></div></form></div>\n</div>\n\n<div id=\"QuickLinks\"><a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=FISH\"><img src=\"../images/sm_fish.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=DOGS\"><img src=\"../images/sm_dogs.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=REPTILES\"><img src=\"../images/sm_reptiles.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=CATS\"><img src=\"../images/sm_cats.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=BIRDS\"><img src=\"../images/sm_birds.gif\" /></a></div>\n\n</div>\n\n<div id=\"Content\">\n\n\n<div id=\"BackLink\"><a href=\"/actions/Catalog.action\">Return to Main Menu</a></div>\n\n<div id=\"Catalog\">\n\n<h2>Fish</h2>\n\n<table>\n\t<tr>\n\t\t<th>Product ID</th>\n\t\t<th>Name</th>\n\t</tr>\n\t\n\t\t<tr>\n\t\t\t<td><a href=\"/actions/Catalog.action?viewProduct=&amp;productId=FI-SW-01\">FI-SW-01</a></td>\n\t\t\t<td>Angelfish</td>\n\t\t</tr>\n\t\n\t\t<tr>\n\t\t\t<td><a href=\"/actions/Catalog.action?viewProduct=&amp;productId=FI-SW-02\">FI-SW-02</a></td>\n\t\t\t<td>Tiger Shark</td>\n\t\t</tr>\n\t\n\t\t<tr>\n\t\t\t<td><a href=\"/actions/Catalog.action?viewProduct=&amp;productId=FI-FW-01\">FI-FW-01</a></td>\n\t\t\t<td>Koi</td>\n\t\t</tr>\n\t\n\t\t<tr>\n\t\t\t<td><a href=\"/actions/Catalog.action?viewProduct=&amp;productId=FI-FW-02\">FI-FW-02</a></td>\n\t\t\t<td>Goldfish</td>\n\t\t</tr>\n\t\n</table>\n\n</div>\n\n\n</div>\n\n<div id=\"CTA\">\nElevate you load-testing with <a href=\"https://octoperf.com\">OctoPerf</a>!\n</div>\n\n<div id=\"Footer\">\n\n<div id=\"PoweredBy\">\n&nbsp;&nbsp;Hosted by <a href=\"https://octoperf.com\" target=\"_blank\">https://octoperf.com</a>&nbsp;|&nbsp;Powered by <a href=\"https://mybatis.org/\" target=\"_blank\">www.mybatis.org</a>\n</div>\n\n<div id=\"Banner\">\n\t\n\t\t\n\t\n</div>\n\n</div>\n\n</body>\n</html>\n\n\n\n"
+                time_ms: 188
+            response_preview:
+                status: 200
+                size_bytes: 3828
+                time_ms: 188
+            extractors:
+                - type: regex
+                  from: response_body
+                  var: productId
+                  default: Regex value not found
+                  transform: url_decode
+                  pattern: productId=([^"&<\s]+)
+                  group: "1"
+        - request:
+            method: GET
+            url: /actions/Catalog.action?viewProduct=&productId={{productId}}
+            headers:
+                Connection: keep-alive
+                Cookie: JSESSIONID=0AF1B62CC563EADE13BD295B93F1A246
+                Referer: https://petstore.octoperf.com/actions/Catalog.action?viewCategory=&categoryId={{categoryId}}
+                Upgrade-Insecure-Requests: "1"
+            recorded_at: "2026-05-28T07:35:44.893093Z"
+            response:
+                status: 200
+                headers:
+                    Connection: keep-alive
+                    Content-Language: en-US
+                    Content-Length: "3726"
+                    Content-Type: text/html;charset=UTF-8
+                    Date: Thu, 28 May 2026 07:35:44 GMT
+                    Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+                body: "\n\n\n\n\n\n\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\n\"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n\n<head>\n<link rel=\"StyleSheet\" href=\"../css/jpetstore.css\" type=\"text/css\"\n\tmedia=\"screen\" />\n\n<meta name=\"generator\"\n\tcontent=\"HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org\" />\n<title>JPetStore Demo</title>\n<meta content=\"text/html; charset=windows-1252\"\n\thttp-equiv=\"Content-Type\" />\n<meta http-equiv=\"Cache-Control\" content=\"max-age=0\" />\n<meta http-equiv=\"Cache-Control\" content=\"no-cache\" />\n<meta http-equiv=\"expires\" content=\"0\" />\n<meta http-equiv=\"Expires\" content=\"Tue, 01 Jan 1980 1:00:00 GMT\" />\n<meta http-equiv=\"Pragma\" content=\"no-cache\" />\n</head>\n\n<body>\n\n<div id=\"Header\">\n\n<div id=\"Logo\">\n<div id=\"LogoContent\">\n&nbsp;\n<a href=\"/actions/Catalog.action\"><img src=\"../images/logo-topbar.svg\" /></a></div>\n</div>\n\n<div id=\"Menu\">\n<div id=\"MenuContent\"><a href=\"/actions/Cart.action?viewCart=\"><img align=\"middle\" name=\"img_cart\" src=\"../images/cart.gif\" /></a> <img align=\"middle\" src=\"../images/separator.gif\" />  \n\t\n \n\t\n\t\t<a href=\"/actions/Account.action?signoff=\">Sign Out</a>\n\t\t<img align=\"middle\" src=\"../images/separator.gif\" />\n\t\t<a href=\"/actions/Account.action?editAccountForm=\">My Account</a>\n\t\n <img align=\"middle\" src=\"../images/separator.gif\" /> <a\n\thref=\"../help.html\">?</a></div>\n</div>\n\n<div id=\"Search\">\n<div id=\"SearchContent\"><form method=\"post\" action=\"/actions/Catalog.action\">\n\t<input size=\"14\" name=\"keyword\" type=\"text\" />\n\t<input name=\"searchProducts\" type=\"submit\" value=\"Search\" />\n<div style=\"display: none;\"><input type=\"hidden\" name=\"_sourcePage\" value=\"Sa0nP_zq8KdaNdZHiXOboQ-P5glEqeNDA27Y1hMJrBGzdER5OsW8Sc-5_QAUMs7dYQ2dQuDDTvpKZXWwESer1Pbe12F-JMYMn7FHJRYPeDg=\" /><input type=\"hidden\" name=\"__fp\" value=\"m5jgMYPMs3-dnzdv527ojp1ySiS9MuY_fSKqVl1KQZMxIOtzBvtYsRpt0ajWqqjK\" /></div></form></div>\n</div>\n\n<div id=\"QuickLinks\"><a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=FISH\"><img src=\"../images/sm_fish.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=DOGS\"><img src=\"../images/sm_dogs.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=REPTILES\"><img src=\"../images/sm_reptiles.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=CATS\"><img src=\"../images/sm_cats.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=BIRDS\"><img src=\"../images/sm_birds.gif\" /></a></div>\n\n</div>\n\n<div id=\"Content\">\n\n\n\n\n<div id=\"BackLink\"><a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=FISH\">Return to FISH</a></div>\n\n<div id=\"Catalog\">\n\n<h2>Tiger Shark</h2>\n\n<table>\n\t<tr>\n\t\t<th>Item ID</th>\n\t\t<th>Product ID</th>\n\t\t<th>Description</th>\n\t\t<th>List Price</th>\n\t\t<th>&nbsp;</th>\n\t</tr>\n\t\n\t\t<tr>\n\t\t\t<td><a href=\"/actions/Catalog.action?viewItem=&amp;itemId=EST-3\">EST-3</a></td>\n\t\t\t<td>FI-SW-02</td>\n\t\t\t<td>Toothless  \n\t\t\t  Tiger Shark</td>\n\t\t\t<td>$18.50</td>\n\t\t\t<td><a href=\"/actions/Cart.action?addItemToCart=&amp;workingItemId=EST-3\" class=\"Button\">Add to Cart</a></td>\n\t\t</tr>\n\t\n\t<tr>\n\t\t<td>\n\t\t</td>\n\t</tr>\n</table>\n\n</div>\n\n\n</div>\n\n<div id=\"CTA\">\nElevate you load-testing with <a href=\"https://octoperf.com\">OctoPerf</a>!\n</div>\n\n<div id=\"Footer\">\n\n<div id=\"PoweredBy\">\n&nbsp;&nbsp;Hosted by <a href=\"https://octoperf.com\" target=\"_blank\">https://octoperf.com</a>&nbsp;|&nbsp;Powered by <a href=\"https://mybatis.org/\" target=\"_blank\">www.mybatis.org</a>\n</div>\n\n<div id=\"Banner\">\n\t\n\t\t\n\t\n</div>\n\n</div>\n\n</body>\n</html>\n\n\n\n\n\n\n"
+                time_ms: 183
+            response_preview:
+                status: 200
+                size_bytes: 3726
+                time_ms: 183
+            extractors:
+                - type: regex
+                  from: response_body
+                  var: workingItemId
+                  default: Regex value not found
+                  transform: url_decode
+                  pattern: workingItemId=([^"&<\s]+)
+                  group: "1"
+        - request:
+            method: GET
+            url: /actions/Cart.action?addItemToCart=&workingItemId={{workingItemId}}
+            headers:
+                Connection: keep-alive
+                Cookie: JSESSIONID=0AF1B62CC563EADE13BD295B93F1A246
+                Referer: https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&productId={{productId}}
+                Upgrade-Insecure-Requests: "1"
+            recorded_at: "2026-05-28T07:35:54.95361Z"
+            response:
+                status: 200
+                headers:
+                    Connection: keep-alive
+                    Content-Language: en-US
+                    Content-Length: "4574"
+                    Content-Type: text/html;charset=UTF-8
+                    Date: Thu, 28 May 2026 07:35:55 GMT
+                    Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+                body: "\n\n\n\n\n\n\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\n\"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n\n<head>\n<link rel=\"StyleSheet\" href=\"../css/jpetstore.css\" type=\"text/css\"\n\tmedia=\"screen\" />\n\n<meta name=\"generator\"\n\tcontent=\"HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org\" />\n<title>JPetStore Demo</title>\n<meta content=\"text/html; charset=windows-1252\"\n\thttp-equiv=\"Content-Type\" />\n<meta http-equiv=\"Cache-Control\" content=\"max-age=0\" />\n<meta http-equiv=\"Cache-Control\" content=\"no-cache\" />\n<meta http-equiv=\"expires\" content=\"0\" />\n<meta http-equiv=\"Expires\" content=\"Tue, 01 Jan 1980 1:00:00 GMT\" />\n<meta http-equiv=\"Pragma\" content=\"no-cache\" />\n</head>\n\n<body>\n\n<div id=\"Header\">\n\n<div id=\"Logo\">\n<div id=\"LogoContent\">\n&nbsp;\n<a href=\"/actions/Catalog.action\"><img src=\"../images/logo-topbar.svg\" /></a></div>\n</div>\n\n<div id=\"Menu\">\n<div id=\"MenuContent\"><a href=\"/actions/Cart.action?viewCart=\"><img align=\"middle\" name=\"img_cart\" src=\"../images/cart.gif\" /></a> <img align=\"middle\" src=\"../images/separator.gif\" />  \n\t\n \n\t\n\t\t<a href=\"/actions/Account.action?signoff=\">Sign Out</a>\n\t\t<img align=\"middle\" src=\"../images/separator.gif\" />\n\t\t<a href=\"/actions/Account.action?editAccountForm=\">My Account</a>\n\t\n <img align=\"middle\" src=\"../images/separator.gif\" /> <a\n\thref=\"../help.html\">?</a></div>\n</div>\n\n<div id=\"Search\">\n<div id=\"SearchContent\"><form method=\"post\" action=\"/actions/Catalog.action\">\n\t<input size=\"14\" name=\"keyword\" type=\"text\" />\n\t<input name=\"searchProducts\" type=\"submit\" value=\"Search\" />\n<div style=\"display: none;\"><input type=\"hidden\" name=\"_sourcePage\" value=\"Zna0oNUuJ1TB3RUq-NxJxkOblmqe7cg_fh5LwyQXqzAZZ-nWGxkCAcaSROQT9-4PZSzb71Vw8jdIwV0KequlFBhwbbULSbpu\" /><input type=\"hidden\" name=\"__fp\" value=\"lxSdrLmWd3HpPGQIm4lpAGfr2Wqe6q7pjDpvzW9EiT7iIp4KwcnARjMqy7wML-4r\" /></div></form></div>\n</div>\n\n<div id=\"QuickLinks\"><a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=FISH\"><img src=\"../images/sm_fish.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=DOGS\"><img src=\"../images/sm_dogs.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=REPTILES\"><img src=\"../images/sm_reptiles.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=CATS\"><img src=\"../images/sm_cats.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=BIRDS\"><img src=\"../images/sm_birds.gif\" /></a></div>\n\n</div>\n\n<div id=\"Content\">\n\n\n<div id=\"BackLink\"><a href=\"/actions/Catalog.action\">Return to Main Menu</a></div>\n\n<div id=\"Catalog\">\n\n<div id=\"Cart\">\n\n<h2>Shopping Cart</h2>\n<form method=\"post\" action=\"/actions/Cart.action\">\n\t<table>\n\t\t<tr>\n\t\t\t<th><b>Item ID</b></th>\n\t\t\t<th><b>Product ID</b></th>\n\t\t\t<th><b>Description</b></th>\n\t\t\t<th><b>In Stock?</b></th>\n\t\t\t<th><b>Quantity</b></th>\n\t\t\t<th><b>List Price</b></th>\n\t\t\t<th><b>Total Cost</b></th>\n\t\t\t<th>&nbsp;</th>\n\t\t</tr>\n\n\t\t\n\n\t\t\n\t\t\t<tr>\n\t\t\t\t<td><a href=\"/actions/Catalog.action?viewItem=&amp;itemId=EST-3\">EST-3</a></td>\n\t\t\t\t<td>FI-SW-02</td>\n\t\t\t\t<td>Toothless \n\t\t\t\t \n\t\t\t\t Tiger Shark</td>\n\t\t\t\t<td>true</td>\n\t\t\t\t<td><input size=\"3\" name=\"EST-3\" type=\"text\" value=\"1\" /></td>\n\t\t\t\t<td>$18.50</td>\n\t\t\t\t<td>$18.50</td>\n\t\t\t\t<td><a href=\"/actions/Cart.action?removeItemFromCart=&amp;workingItemId=EST-3\" class=\"Button\">Remove</a></td>\n\t\t\t</tr>\n\t\t\n\t\t<tr>\n\t\t\t<td colspan=\"7\">Sub Total: $18.50 <input name=\"updateCartQuantities\" type=\"submit\" value=\"Update Cart\" /></td>\n\t\t\t<td>&nbsp;</td>\n\t\t</tr>\n\t</table>\n\n<div style=\"display: none;\"><input type=\"hidden\" name=\"_sourcePage\" value=\"LZGWfrB-1GVtsJpawvKLPlDg1v60Zpz53a0tW_bl4aixmpDyUoA-L_5Tsn3b2TS_uWnHAXALcdplo28LXGx0d-AdoM1NnkBw\" /><input type=\"hidden\" name=\"__fp\" value=\"a3L-OoXUvFWlZJQ6uOFh1HW1DwMrOvPduqnzJzqnxUIDGD-T7_5ToZajEkBj-ZxA\" /></div></form> \n\t<a href=\"/actions/Order.action?newOrderForm=\" class=\"Button\">Proceed to Checkout</a>\n</div>\n\n<div id=\"MyList\">\n  \n\t\n  \n</div>\n\n<div id=\"Separator\">&nbsp;</div>\n</div>\n\n\n</div>\n\n<div id=\"CTA\">\nElevate you load-testing with <a href=\"https://octoperf.com\">OctoPerf</a>!\n</div>\n\n<div id=\"Footer\">\n\n<div id=\"PoweredBy\">\n&nbsp;&nbsp;Hosted by <a href=\"https://octoperf.com\" target=\"_blank\">https://octoperf.com</a>&nbsp;|&nbsp;Powered by <a href=\"https://mybatis.org/\" target=\"_blank\">www.mybatis.org</a>\n</div>\n\n<div id=\"Banner\">\n\t\n\t\t\n\t\n</div>\n\n</div>\n\n</body>\n</html>\n\n"
+                time_ms: 182
+            response_preview:
+                status: 200
+                size_bytes: 4574
+                time_ms: 182
+        - request:
+            method: GET
+            url: /actions/Order.action?newOrderForm=
+            headers:
+                Connection: keep-alive
+                Cookie: JSESSIONID=0AF1B62CC563EADE13BD295B93F1A246
+                Referer: https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&workingItemId={{workingItemId}}
+                Upgrade-Insecure-Requests: "1"
+            recorded_at: "2026-05-28T07:36:07.242575Z"
+            response:
+                status: 200
+                headers:
+                    Connection: keep-alive
+                    Content-Language: en-US
+                    Content-Length: "5344"
+                    Content-Type: text/html;charset=UTF-8
+                    Date: Thu, 28 May 2026 07:36:07 GMT
+                    Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+                body: "\n\n\n\n\n\n\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\n\"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n\n<head>\n<link rel=\"StyleSheet\" href=\"../css/jpetstore.css\" type=\"text/css\"\n\tmedia=\"screen\" />\n\n<meta name=\"generator\"\n\tcontent=\"HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org\" />\n<title>JPetStore Demo</title>\n<meta content=\"text/html; charset=windows-1252\"\n\thttp-equiv=\"Content-Type\" />\n<meta http-equiv=\"Cache-Control\" content=\"max-age=0\" />\n<meta http-equiv=\"Cache-Control\" content=\"no-cache\" />\n<meta http-equiv=\"expires\" content=\"0\" />\n<meta http-equiv=\"Expires\" content=\"Tue, 01 Jan 1980 1:00:00 GMT\" />\n<meta http-equiv=\"Pragma\" content=\"no-cache\" />\n</head>\n\n<body>\n\n<div id=\"Header\">\n\n<div id=\"Logo\">\n<div id=\"LogoContent\">\n&nbsp;\n<a href=\"/actions/Catalog.action\"><img src=\"../images/logo-topbar.svg\" /></a></div>\n</div>\n\n<div id=\"Menu\">\n<div id=\"MenuContent\"><a href=\"/actions/Cart.action?viewCart=\"><img align=\"middle\" name=\"img_cart\" src=\"../images/cart.gif\" /></a> <img align=\"middle\" src=\"../images/separator.gif\" />  \n\t\n \n\t\n\t\t<a href=\"/actions/Account.action?signoff=\">Sign Out</a>\n\t\t<img align=\"middle\" src=\"../images/separator.gif\" />\n\t\t<a href=\"/actions/Account.action?editAccountForm=\">My Account</a>\n\t\n <img align=\"middle\" src=\"../images/separator.gif\" /> <a\n\thref=\"../help.html\">?</a></div>\n</div>\n\n<div id=\"Search\">\n<div id=\"SearchContent\"><form method=\"post\" action=\"/actions/Catalog.action\">\n\t<input size=\"14\" name=\"keyword\" type=\"text\" />\n\t<input name=\"searchProducts\" type=\"submit\" value=\"Search\" />\n<div style=\"display: none;\"><input type=\"hidden\" name=\"_sourcePage\" value=\"4Ea_kqjqdNAR3gONtOaq1Lt1LNnOCSejil2BI1o8OY0bSwyQZfu_69asYRA14aqjSUlul3dkB2JZy9lPp2lrEnNOy9xQl19Z55eq9IZ1IBs=\" /><input type=\"hidden\" name=\"__fp\" value=\"-1FJ1qEfpp7gLWkYt7lJdFZHZ3PD304rbXmaABb396xBHNHMBlQqmwfBCgzQMDI8\" /></div></form></div>\n</div>\n\n<div id=\"QuickLinks\"><a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=FISH\"><img src=\"../images/sm_fish.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=DOGS\"><img src=\"../images/sm_dogs.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=REPTILES\"><img src=\"../images/sm_reptiles.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=CATS\"><img src=\"../images/sm_cats.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=BIRDS\"><img src=\"../images/sm_birds.gif\" /></a></div>\n\n</div>\n\n<div id=\"Content\">\n\n\n<div id=\"Catalog\"><form method=\"post\" action=\"/actions/Order.action\">\n\n\t<table>\n\t\t<tr>\n\t\t\t<th colspan=2>Payment Details</th>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Card Type:</td>\n\t\t\t<td><select name=\"order.cardType\">\n\t\t\t\t<option value=\"Visa\" selected=\"selected\">Visa</option><option value=\"MasterCard\">MasterCard</option><option value=\"American Express\">American Express</option>\n\t\t\t</select></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Card Number:</td>\n\t\t\t<td><input name=\"order.creditCard\" type=\"text\" value=\"999 9999 9999 9999\" /> * Use a fake\n\t\t\tnumber!</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Expiry Date (MM/YYYY):</td>\n\t\t\t<td><input name=\"order.expiryDate\" type=\"text\" value=\"12/03\" /></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<th colspan=2>Billing Address</th>\n\t\t</tr>\n\n\t\t<tr>\n\t\t\t<td>First name:</td>\n\t\t\t<td><input name=\"order.billToFirstName\" type=\"text\" value=\"Marg Aman\" /></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Last name:</td>\n\t\t\t<td><input name=\"order.billToLastName\" type=\"text\" value=\"Sharma\" /></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Address 1:</td>\n\t\t\t<td><input size=\"40\" name=\"order.billAddress1\" type=\"text\" value=\"sobha dream garden\" /></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Address 2:</td>\n\t\t\t<td><input size=\"40\" name=\"order.billAddress2\" type=\"text\" value=\"kannur\" /></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>City:</td>\n\t\t\t<td><input name=\"order.billCity\" type=\"text\" value=\"bangalore\" /></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>State:</td>\n\t\t\t<td><input size=\"4\" name=\"order.billState\" type=\"text\" value=\"karnataka\" /></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Zip:</td>\n\t\t\t<td><input size=\"10\" name=\"order.billZip\" type=\"text\" value=\"560064\" /></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Country:</td>\n\t\t\t<td><input size=\"15\" name=\"order.billCountry\" type=\"text\" value=\"india\" /></td>\n\t\t</tr>\n\n\t\t<tr>\n\t\t\t<td colspan=2><input name=\"shippingAddressRequired\" type=\"checkbox\" value=\"true\" />\n\t\t\tShip to different address...</td>\n\t\t</tr>\n\n\t</table>\n\n\t<input name=\"newOrder\" type=\"submit\" value=\"Continue\" />\n\n<div style=\"display: none;\"><input type=\"hidden\" name=\"_sourcePage\" value=\"VOR5MNTQMkpbEzEFW1H6OCbIiOJkf26bO1jpC4LCOlweBcLWY4FRZdtfrrBwOrucKy_XyqBbDHYcZi497jaIbz6rq292P93MlapYOmswdfc=\" /><input type=\"hidden\" name=\"__fp\" value=\"C7vfR_i-fFWUKu5nHTPdTNJ-m_svd23a0G0k7sdmtyYB_A4tfVq1IjGFj-JQolKMjUL7x0jQ7f1rtxCA7R_oYUrytKVgmIxXSw9SFp_3J2Ok0R8N7XW1RQ==\" /></div></form></div>\n\n\n</div>\n\n<div id=\"CTA\">\nElevate you load-testing with <a href=\"https://octoperf.com\">OctoPerf</a>!\n</div>\n\n<div id=\"Footer\">\n\n<div id=\"PoweredBy\">\n&nbsp;&nbsp;Hosted by <a href=\"https://octoperf.com\" target=\"_blank\">https://octoperf.com</a>&nbsp;|&nbsp;Powered by <a href=\"https://mybatis.org/\" target=\"_blank\">www.mybatis.org</a>\n</div>\n\n<div id=\"Banner\">\n\t\n\t\t\n\t\n</div>\n\n</div>\n\n</body>\n</html>\n\n"
+                time_ms: 191
+            response_preview:
+                status: 200
+                size_bytes: 5344
+                time_ms: 191
+            extractors:
+                - type: regex
+                  from: body
+                  var: __fp2
+                  default: Regex value not found
+                  pattern: (?is)<input[^>]*name=["']__fp["'][^>]*value=["']([^"']+)["']
+                  group: "1"
+                - type: regex
+                  from: body
+                  var: _sourcePage2
+                  default: Regex value not found
+                  pattern: (?is)<input[^>]*name=["']_sourcePage["'][^>]*value=["']([^"']+)["']
+                  group: "1"
+        - request:
+            method: POST
+            url: /actions/Order.action
+            headers:
+                Cache-Control: max-age=0
+                Connection: keep-alive
+                Content-Length: "571"
+                Content-Type: application/x-www-form-urlencoded
+                Cookie: JSESSIONID=0AF1B62CC563EADE13BD295B93F1A246
+                Origin: https://petstore.octoperf.com
+                Referer: https://petstore.octoperf.com/actions/Order.action?newOrderForm=
+                Upgrade-Insecure-Requests: "1"
+            body:
+                - order.cardType: Visa
+                - order.creditCard: 999 9999 9999 9999
+                - order.expiryDate: 12/03
+                - order.billToFirstName: Marg Aman
+                - order.billToLastName: Sharma
+                - order.billAddress1: sobha dream garden
+                - order.billAddress2: kannur
+                - order.billCity: bangalore
+                - order.billState: karnataka
+                - order.billZip: "560064"
+                - order.billCountry: india
+                - newOrder: Continue
+                - _sourcePage: '{{_sourcePage2}}'
+                - __fp: '{{__fp2}}'
+            recorded_at: "2026-05-28T07:36:18.853955Z"
+            response:
+                status: 200
+                headers:
+                    Connection: keep-alive
+                    Content-Language: en-US
+                    Content-Length: "4495"
+                    Content-Type: text/html;charset=UTF-8
+                    Date: Thu, 28 May 2026 07:36:18 GMT
+                    Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+                body: "\n\n\n\n\n\n\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\n\"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n\n<head>\n<link rel=\"StyleSheet\" href=\"../css/jpetstore.css\" type=\"text/css\"\n\tmedia=\"screen\" />\n\n<meta name=\"generator\"\n\tcontent=\"HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org\" />\n<title>JPetStore Demo</title>\n<meta content=\"text/html; charset=windows-1252\"\n\thttp-equiv=\"Content-Type\" />\n<meta http-equiv=\"Cache-Control\" content=\"max-age=0\" />\n<meta http-equiv=\"Cache-Control\" content=\"no-cache\" />\n<meta http-equiv=\"expires\" content=\"0\" />\n<meta http-equiv=\"Expires\" content=\"Tue, 01 Jan 1980 1:00:00 GMT\" />\n<meta http-equiv=\"Pragma\" content=\"no-cache\" />\n</head>\n\n<body>\n\n<div id=\"Header\">\n\n<div id=\"Logo\">\n<div id=\"LogoContent\">\n&nbsp;\n<a href=\"/actions/Catalog.action\"><img src=\"../images/logo-topbar.svg\" /></a></div>\n</div>\n\n<div id=\"Menu\">\n<div id=\"MenuContent\"><a href=\"/actions/Cart.action?viewCart=\"><img align=\"middle\" name=\"img_cart\" src=\"../images/cart.gif\" /></a> <img align=\"middle\" src=\"../images/separator.gif\" />  \n\t\n \n\t\n\t\t<a href=\"/actions/Account.action?signoff=\">Sign Out</a>\n\t\t<img align=\"middle\" src=\"../images/separator.gif\" />\n\t\t<a href=\"/actions/Account.action?editAccountForm=\">My Account</a>\n\t\n <img align=\"middle\" src=\"../images/separator.gif\" /> <a\n\thref=\"../help.html\">?</a></div>\n</div>\n\n<div id=\"Search\">\n<div id=\"SearchContent\"><form method=\"post\" action=\"/actions/Catalog.action\">\n\t<input size=\"14\" name=\"keyword\" type=\"text\" />\n\t<input name=\"searchProducts\" type=\"submit\" value=\"Search\" />\n<div style=\"display: none;\"><input type=\"hidden\" name=\"_sourcePage\" value=\"Uqmr8iA6od0U9PYQufkZy0Ge2nndtFfp04D2iL70zRbVNct4lz_PlG7aVbDoKOpoYrSrUqzNPVL71gFRqjm51mmk3rLNBbfX0qdzb5m2GGo=\" /><input type=\"hidden\" name=\"__fp\" value=\"h7OFG3RR7AAxntzYJsYKr_xdXqESvKsiSTczJ3PXou4JA4f4-3h4JBHgEy_HSHZX\" /></div></form></div>\n</div>\n\n<div id=\"QuickLinks\"><a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=FISH\"><img src=\"../images/sm_fish.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=DOGS\"><img src=\"../images/sm_dogs.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=REPTILES\"><img src=\"../images/sm_reptiles.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=CATS\"><img src=\"../images/sm_cats.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=BIRDS\"><img src=\"../images/sm_birds.gif\" /></a></div>\n\n</div>\n\n<div id=\"Content\">\n\n\n<div id=\"BackLink\"><a href=\"/actions/Catalog.action\">Return to Main Menu</a></div>\n\n<div id=\"Catalog\">Please confirm the information below and then\npress continue...\n\n<table>\n\t<tr>\n\t\t<th align=\"center\" colspan=\"2\"><font size=\"4\"><b>Order</b></font>\n\t\t<br />\n\t\t<font size=\"3\"><b> 2026/05/28 07:36:07</b></font>\n\t\t</th>\n\t</tr>\n\n\t<tr>\n\t\t<th colspan=\"2\">Billing Address</th>\n\t</tr>\n\t<tr>\n\t\t<td>First name:</td>\n\t\t<td>Marg Aman</td>\n\t</tr>\n\t<tr>\n\t\t<td>Last name:</td>\n\t\t<td>Sharma</td>\n\t</tr>\n\t<tr>\n\t\t<td>Address 1:</td>\n\t\t<td>sobha dream garden</td>\n\t</tr>\n\t<tr>\n\t\t<td>Address 2:</td>\n\t\t<td>kannur</td>\n\t</tr>\n\t<tr>\n\t\t<td>City:</td>\n\t\t<td>bangalore</td>\n\t</tr>\n\t<tr>\n\t\t<td>State:</td>\n\t\t<td>karnataka</td>\n\t</tr>\n\t<tr>\n\t\t<td>Zip:</td>\n\t\t<td>560064</td>\n\t</tr>\n\t<tr>\n\t\t<td>Country:</td>\n\t\t<td>india</td>\n\t</tr>\n\t<tr>\n\t\t<th colspan=\"2\">Shipping Address</th>\n\t</tr>\n\t<tr>\n\t\t<td>First name:</td>\n\t\t<td>Marg Aman</td>\n\t</tr>\n\t<tr>\n\t\t<td>Last name:</td>\n\t\t<td>Sharma</td>\n\t</tr>\n\t<tr>\n\t\t<td>Address 1:</td>\n\t\t<td>sobha dream garden</td>\n\t</tr>\n\t<tr>\n\t\t<td>Address 2:</td>\n\t\t<td>kannur</td>\n\t</tr>\n\t<tr>\n\t\t<td>City:</td>\n\t\t<td>bangalore</td>\n\t</tr>\n\t<tr>\n\t\t<td>State:</td>\n\t\t<td>karnataka</td>\n\t</tr>\n\t<tr>\n\t\t<td>Zip:</td>\n\t\t<td>560064</td>\n\t</tr>\n\t<tr>\n\t\t<td>Country:</td>\n\t\t<td>india</td>\n\t</tr>\n\n</table>\n\n<a href=\"/actions/Order.action?newOrder=&amp;confirmed=true\" class=\"Button\">Confirm</a></div>\n\n\n</div>\n\n<div id=\"CTA\">\nElevate you load-testing with <a href=\"https://octoperf.com\">OctoPerf</a>!\n</div>\n\n<div id=\"Footer\">\n\n<div id=\"PoweredBy\">\n&nbsp;&nbsp;Hosted by <a href=\"https://octoperf.com\" target=\"_blank\">https://octoperf.com</a>&nbsp;|&nbsp;Powered by <a href=\"https://mybatis.org/\" target=\"_blank\">www.mybatis.org</a>\n</div>\n\n<div id=\"Banner\">\n\t\n\t\t\n\t\n</div>\n\n</div>\n\n</body>\n</html>\n\n\n\n\n\n\n"
+                time_ms: 179
+            response_preview:
+                status: 200
+                size_bytes: 4495
+                time_ms: 179
+        - request:
+            method: GET
+            url: /actions/Order.action?newOrder=&confirmed=true
+            headers:
+                Connection: keep-alive
+                Cookie: JSESSIONID=0AF1B62CC563EADE13BD295B93F1A246
+                Referer: https://petstore.octoperf.com/actions/Order.action
+                Upgrade-Insecure-Requests: "1"
+            recorded_at: "2026-05-28T07:36:32.473999Z"
+            response:
+                status: 200
+                headers:
+                    Connection: keep-alive
+                    Content-Language: en-US
+                    Content-Length: "5196"
+                    Content-Type: text/html;charset=UTF-8
+                    Date: Thu, 28 May 2026 07:36:32 GMT
+                    Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+                body: "\n\n\n\n\n\n\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\n\"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n\n<head>\n<link rel=\"StyleSheet\" href=\"../css/jpetstore.css\" type=\"text/css\"\n\tmedia=\"screen\" />\n\n<meta name=\"generator\"\n\tcontent=\"HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org\" />\n<title>JPetStore Demo</title>\n<meta content=\"text/html; charset=windows-1252\"\n\thttp-equiv=\"Content-Type\" />\n<meta http-equiv=\"Cache-Control\" content=\"max-age=0\" />\n<meta http-equiv=\"Cache-Control\" content=\"no-cache\" />\n<meta http-equiv=\"expires\" content=\"0\" />\n<meta http-equiv=\"Expires\" content=\"Tue, 01 Jan 1980 1:00:00 GMT\" />\n<meta http-equiv=\"Pragma\" content=\"no-cache\" />\n</head>\n\n<body>\n\n<div id=\"Header\">\n\n<div id=\"Logo\">\n<div id=\"LogoContent\">\n&nbsp;\n<a href=\"/actions/Catalog.action\"><img src=\"../images/logo-topbar.svg\" /></a></div>\n</div>\n\n<div id=\"Menu\">\n<div id=\"MenuContent\"><a href=\"/actions/Cart.action?viewCart=\"><img align=\"middle\" name=\"img_cart\" src=\"../images/cart.gif\" /></a> <img align=\"middle\" src=\"../images/separator.gif\" />  \n\t\n \n\t\n\t\t<a href=\"/actions/Account.action?signoff=\">Sign Out</a>\n\t\t<img align=\"middle\" src=\"../images/separator.gif\" />\n\t\t<a href=\"/actions/Account.action?editAccountForm=\">My Account</a>\n\t\n <img align=\"middle\" src=\"../images/separator.gif\" /> <a\n\thref=\"../help.html\">?</a></div>\n</div>\n\n<div id=\"Search\">\n<div id=\"SearchContent\"><form method=\"post\" action=\"/actions/Catalog.action\">\n\t<input size=\"14\" name=\"keyword\" type=\"text\" />\n\t<input name=\"searchProducts\" type=\"submit\" value=\"Search\" />\n<div style=\"display: none;\"><input type=\"hidden\" name=\"_sourcePage\" value=\"CMJga-tzEPfi0Ny2OBLtM6zyCXf1fSl5dfB9_YlMAzXeTgLoYWyGumlqa0Jasd0Cj3yoz_MWV0g_HIZrRkWD4wiisqhuJUC1u67ohzHcupA=\" /><input type=\"hidden\" name=\"__fp\" value=\"TtXUpJaz7YhJ2EnFgpkGk7lQi60LUPiYWlWp6yupxSTon-8qhnR4Ik8YMyMQCRkK\" /></div></form></div>\n</div>\n\n<div id=\"QuickLinks\"><a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=FISH\"><img src=\"../images/sm_fish.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=DOGS\"><img src=\"../images/sm_dogs.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=REPTILES\"><img src=\"../images/sm_reptiles.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=CATS\"><img src=\"../images/sm_cats.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=BIRDS\"><img src=\"../images/sm_birds.gif\" /></a></div>\n\n</div>\n\n<div id=\"Content\"><ul class=\"messages\"><li>Thank you, your order has been submitted.</li></ul>\n\n\n<div id=\"BackLink\"><a href=\"/actions/Catalog.action\">Return to Main Menu</a></div>\n\n<div id=\"Catalog\">\n\n<table>\n\t<tr>\n\t\t<th align=\"center\" colspan=\"2\">Order #35852\n\t\t2026/05/28 07:36:07</th>\n\t</tr>\n\t<tr>\n\t\t<th colspan=\"2\">Payment Details</th>\n\t</tr>\n\t<tr>\n\t\t<td>Card Type:</td>\n\t\t<td>Visa</td>\n\t</tr>\n\t<tr>\n\t\t<td>Card Number:</td>\n\t\t<td>999 9999 9999 9999 * Fake\n\t\tnumber!</td>\n\t</tr>\n\t<tr>\n\t\t<td>Expiry Date (MM/YYYY):</td>\n\t\t<td>12/03</td>\n\t</tr>\n\t<tr>\n\t\t<th colspan=\"2\">Billing Address</th>\n\t</tr>\n\t<tr>\n\t\t<td>First name:</td>\n\t\t<td>Marg Aman</td>\n\t</tr>\n\t<tr>\n\t\t<td>Last name:</td>\n\t\t<td>Sharma</td>\n\t</tr>\n\t<tr>\n\t\t<td>Address 1:</td>\n\t\t<td>sobha dream garden</td>\n\t</tr>\n\t<tr>\n\t\t<td>Address 2:</td>\n\t\t<td>kannur</td>\n\t</tr>\n\t<tr>\n\t\t<td>City:</td>\n\t\t<td>bangalore</td>\n\t</tr>\n\t<tr>\n\t\t<td>State:</td>\n\t\t<td>karnataka</td>\n\t</tr>\n\t<tr>\n\t\t<td>Zip:</td>\n\t\t<td>560064</td>\n\t</tr>\n\t<tr>\n\t\t<td>Country:</td>\n\t\t<td>india</td>\n\t</tr>\n\t<tr>\n\t\t<th colspan=\"2\">Shipping Address</th>\n\t</tr>\n\t<tr>\n\t\t<td>First name:</td>\n\t\t<td>Marg Aman</td>\n\t</tr>\n\t<tr>\n\t\t<td>Last name:</td>\n\t\t<td>Sharma</td>\n\t</tr>\n\t<tr>\n\t\t<td>Address 1:</td>\n\t\t<td>sobha dream garden</td>\n\t</tr>\n\t<tr>\n\t\t<td>Address 2:</td>\n\t\t<td>kannur</td>\n\t</tr>\n\t<tr>\n\t\t<td>City:</td>\n\t\t<td>bangalore</td>\n\t</tr>\n\t<tr>\n\t\t<td>State:</td>\n\t\t<td>karnataka</td>\n\t</tr>\n\t<tr>\n\t\t<td>Zip:</td>\n\t\t<td>560064</td>\n\t</tr>\n\t<tr>\n\t\t<td>Country:</td>\n\t\t<td>india</td>\n\t</tr>\n\t<tr>\n\t\t<td>Courier:</td>\n\t\t<td>UPS</td>\n\t</tr>\n\t<tr>\n\t\t<td colspan=\"2\">Status: P</td>\n\t</tr>\n\t<tr>\n\t\t<td colspan=\"2\">\n\t\t<table>\n\t\t\t<tr>\n\t\t\t\t<th>Item ID</th>\n\t\t\t\t<th>Description</th>\n\t\t\t\t<th>Quantity</th>\n\t\t\t\t<th>Price</th>\n\t\t\t\t<th>Total Cost</th>\n\t\t\t</tr>\n\t\t\t\n\t\t\t\t<tr>\n\t\t\t\t\t<td><a href=\"/actions/Catalog.action?viewItem=&amp;itemId=EST-3\">EST-3</a></td>\n\t\t\t\t\t<td>\n\t\t\t\t\t\tToothless\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\tTiger Shark\n\t\t\t\t\t </td>\n\n\t\t\t\t\t<td>1</td>\n\t\t\t\t\t<td>$18.50</td>\n\t\t\t\t\t<td>$18.50</td>\n\t\t\t\t</tr>\n\t\t\t\n\t\t\t<tr>\n\t\t\t\t<th colspan=\"5\">Total: $18.50</th>\n\t\t\t</tr>\n\t\t</table>\n\t\t</td>\n\t</tr>\n\n</table>\n\n</div>\n\n\n</div>\n\n<div id=\"CTA\">\nElevate you load-testing with <a href=\"https://octoperf.com\">OctoPerf</a>!\n</div>\n\n<div id=\"Footer\">\n\n<div id=\"PoweredBy\">\n&nbsp;&nbsp;Hosted by <a href=\"https://octoperf.com\" target=\"_blank\">https://octoperf.com</a>&nbsp;|&nbsp;Powered by <a href=\"https://mybatis.org/\" target=\"_blank\">www.mybatis.org</a>\n</div>\n\n<div id=\"Banner\">\n\t\n\t\t\n\t\n</div>\n\n</div>\n\n</body>\n</html>\n\n"
+                time_ms: 188
+            response_preview:
+                status: 200
+                size_bytes: 5196
+                time_ms: 188
+        - request:
+            method: GET
+            url: /actions/Account.action?signoff=
+            headers:
+                Connection: keep-alive
+                Cookie: JSESSIONID=0AF1B62CC563EADE13BD295B93F1A246
+                Referer: https://petstore.octoperf.com/actions/Order.action?newOrder=&confirmed=true
+                Upgrade-Insecure-Requests: "1"
+            recorded_at: "2026-05-28T07:36:43.559988Z"
+            response:
+                status: 302
+                headers:
+                    Connection: keep-alive
+                    Content-Language: en-US
+                    Content-Length: "0"
+                    Date: Thu, 28 May 2026 07:36:43 GMT
+                    Location: /actions/Catalog.action
+                    Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+                time_ms: 178
+            response_preview:
+                status: 302
+                size_bytes: 0
+                time_ms: 178
+        - request:
+            method: GET
+            url: /actions/Catalog.action
+            headers:
+                Connection: keep-alive
+                Cookie: JSESSIONID=0AF1B62CC563EADE13BD295B93F1A246
+                Referer: https://petstore.octoperf.com/actions/Order.action?newOrder=&confirmed=true
+                Upgrade-Insecure-Requests: "1"
+            recorded_at: "2026-05-28T07:36:43.743228Z"
+            response:
+                status: 200
+                headers:
+                    Connection: keep-alive
+                    Content-Language: en-US
+                    Content-Length: "4736"
+                    Content-Type: text/html;charset=UTF-8
+                    Date: Thu, 28 May 2026 07:36:43 GMT
+                    Set-Cookie: JSESSIONID=54CBDE6BECA2A1FA6523E9F1E1128252; Path=/; HttpOnly
+                    Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+                body: "\n\n\n\n\n\n\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\n\"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n\n<head>\n<link rel=\"StyleSheet\" href=\"../css/jpetstore.css\" type=\"text/css\"\n\tmedia=\"screen\" />\n\n<meta name=\"generator\"\n\tcontent=\"HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org\" />\n<title>JPetStore Demo</title>\n<meta content=\"text/html; charset=windows-1252\"\n\thttp-equiv=\"Content-Type\" />\n<meta http-equiv=\"Cache-Control\" content=\"max-age=0\" />\n<meta http-equiv=\"Cache-Control\" content=\"no-cache\" />\n<meta http-equiv=\"expires\" content=\"0\" />\n<meta http-equiv=\"Expires\" content=\"Tue, 01 Jan 1980 1:00:00 GMT\" />\n<meta http-equiv=\"Pragma\" content=\"no-cache\" />\n</head>\n\n<body>\n\n<div id=\"Header\">\n\n<div id=\"Logo\">\n<div id=\"LogoContent\">\n&nbsp;\n<a href=\"/actions/Catalog.action\"><img src=\"../images/logo-topbar.svg\" /></a></div>\n</div>\n\n<div id=\"Menu\">\n<div id=\"MenuContent\"><a href=\"/actions/Cart.action?viewCart=\"><img align=\"middle\" name=\"img_cart\" src=\"../images/cart.gif\" /></a> <img align=\"middle\" src=\"../images/separator.gif\" /> \n\t<a href=\"/actions/Account.action?signonForm=\">Sign In</a>\n   <img align=\"middle\" src=\"../images/separator.gif\" /> <a\n\thref=\"../help.html\">?</a></div>\n</div>\n\n<div id=\"Search\">\n<div id=\"SearchContent\"><form method=\"post\" action=\"/actions/Catalog.action\">\n\t<input size=\"14\" name=\"keyword\" type=\"text\" />\n\t<input name=\"searchProducts\" type=\"submit\" value=\"Search\" />\n<div style=\"display: none;\"><input type=\"hidden\" name=\"_sourcePage\" value=\"cOL4o1gr3jWvuSsn0ttnmfvS7LkBa3gXrkoRn9hpUXdePfVp6RCO1t1WXQE3jwBln7qKubsmen6JMy9v-nWUT-xYfOMezjRH\" /><input type=\"hidden\" name=\"__fp\" value=\"f6llQSnFlZunqpi7-T_FE2WZL5gtn5AHPH6AoVGgnwSaYALBM964nPjwSuXDLABX\" /></div></form></div>\n</div>\n\n<div id=\"QuickLinks\"><a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=FISH\"><img src=\"../images/sm_fish.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=DOGS\"><img src=\"../images/sm_dogs.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=REPTILES\"><img src=\"../images/sm_reptiles.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=CATS\"><img src=\"../images/sm_cats.gif\" /></a> <img src=\"../images/separator.gif\" /> <a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=BIRDS\"><img src=\"../images/sm_birds.gif\" /></a></div>\n\n</div>\n\n<div id=\"Content\">\n\n\n<div id=\"Welcome\">\n<div id=\"WelcomeContent\"></div>\n</div>\n\n<div id=\"Main\">\n<div id=\"Sidebar\">\n<div id=\"SidebarContent\"><a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=FISH\"><img src=\"../images/fish_icon.gif\" /></a> <br />\nSaltwater, Freshwater <br />\n<a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=DOGS\"><img src=\"../images/dogs_icon.gif\" /></a> <br />\nVarious Breeds <br />\n<a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=CATS\"><img src=\"../images/cats_icon.gif\" /></a> <br />\nVarious Breeds, Exotic Varieties <br />\n<a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=REPTILES\"><img src=\"../images/reptiles_icon.gif\" /></a> <br />\nLizards, Turtles, Snakes <br />\n<a href=\"/actions/Catalog.action?viewCategory=&amp;categoryId=BIRDS\"><img src=\"../images/birds_icon.gif\" /></a> <br />\nExotic Varieties</div>\n</div>\n\n<div id=\"MainImage\">\n<div id=\"MainImageContent\">\n  <map name=\"estoremap\">\n\t<area alt=\"Birds\" coords=\"72,2,280,250\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=BIRDS\" shape=\"RECT\" />\n\t<area alt=\"Fish\" coords=\"2,180,72,250\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=FISH\" shape=\"RECT\" />\n\t<area alt=\"Dogs\" coords=\"60,250,130,320\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=DOGS\" shape=\"RECT\" />\n\t<area alt=\"Reptiles\" coords=\"140,270,210,340\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=REPTILES\" shape=\"RECT\" />\n\t<area alt=\"Cats\" coords=\"225,240,295,310\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=CATS\" shape=\"RECT\" />\n\t<area alt=\"Birds\" coords=\"280,180,350,250\"\n\t\thref=\"Catalog.action?viewCategory=&categoryId=BIRDS\" shape=\"RECT\" />\n  </map>\n  <img height=\"355\" src=\"../images/splash.gif\" align=\"middle\"\n\tusemap=\"#estoremap\" width=\"350\" /></div>\n</div>\n\n<div id=\"Separator\">&nbsp;</div>\n</div>\n\n\n</div>\n\n<div id=\"CTA\">\nElevate you load-testing with <a href=\"https://octoperf.com\">OctoPerf</a>!\n</div>\n\n<div id=\"Footer\">\n\n<div id=\"PoweredBy\">\n&nbsp;&nbsp;Hosted by <a href=\"https://octoperf.com\" target=\"_blank\">https://octoperf.com</a>&nbsp;|&nbsp;Powered by <a href=\"https://mybatis.org/\" target=\"_blank\">www.mybatis.org</a>\n</div>\n\n<div id=\"Banner\"></div>\n\n</div>\n\n</body>\n</html>\n\n\n"
+                time_ms: 172
+            response_preview:
+                status: 200
+                size_bytes: 4736
+                time_ms: 172
